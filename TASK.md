@@ -3,11 +3,11 @@
 ## Definition of Done
 
 ### Application
-- [ ] FastAPI application runs locally
-- [ ] `GET /` works and returns service info
-- [ ] `GET /health` returns `{"status": "healthy"}`
-- [ ] `GET /api/orders` returns order list
-- [ ] `GET /api/orders/{order_id}` returns single order
+- [x] FastAPI application runs locally (TestClient + uvicorn)
+- [x] `GET /` works and returns service info (verified by tests)
+- [x] `GET /health` returns `{"status": "healthy", ...}` (verified by tests)
+- [x] `GET /api/events` returns event list (verified by tests/test_app.py)
+- [x] `GET /api/events/{event_id}` returns single event + tickets; unknown id returns 404 (verified by tests)
 - [ ] Application logs are structured JSON
 - [ ] Every request emits a log with endpoint, status, duration_ms
 - [ ] Slow requests (>1000ms) emit a WARNING log
